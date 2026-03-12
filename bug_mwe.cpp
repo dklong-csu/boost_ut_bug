@@ -3,7 +3,7 @@
 int main(){
     using namespace boost::ut;
 
-    // This one runs
+    // This runs fine
     double a = 1.e18;
     expect(a == _d(1.e18));
 
